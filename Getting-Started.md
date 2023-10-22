@@ -23,7 +23,7 @@
     sudo gdebi GitHubDesktop-linux-3.1.1-linux1.deb
     ```
     
-- Clone the **[[gra** (Gryphon Racing AI) repository](https://github.com/ugsfume/gra)](https://github.com/ugsfume/gra) using GitHub Desktop
+- Clone the [gra (Gryphon Racing AI) repository](https://github.com/ugsfume/gra) using GitHub Desktop
 - **Open the repository in VSCode**
-    - If you have done everything correctly up to this point, a popup should appear in VSCode asking if you want to reopen the repository in a container. Click yes, and it will start setting up the container automatically. It will probably take 5 minutes. I recommend you click `show log` in the popup to see what’s going on in the background in case things go wrong.
+    - If you have done everything correctly up to this point, a popup should appear in VSCode asking if you want to reopen the repository in a container. Click yes, and it will start setting up the container automatically. It will probably take around 20 minutes, depending on your hardware specs. I recommend you click `show log` in the popup to see what’s going on in the background in case things go wrong.
 - If you got to this point, congratulations! You can start developing your package.
