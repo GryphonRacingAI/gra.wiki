@@ -13,14 +13,14 @@ To create the package called `gra_capture`, use:
 Here's a brief explanation:
 
 - `ccp` is a wrapper for the command `catkin_create_package`, and makes sure you are running it in the correct directory (normally, you must CD into `~/catkin_ws/src`). Has the same synax.
-- `rbc_capture` is the name of the package.
+- `gra_capture` is the name of the package.
 - `std_msgs` and `rospy` are dependencies of the package. Since the node will be written in Python and we might be using standard messages, these are essential.
 
 ### 2. Writing the Simple Publisher Node
 
-You have now created a package. You will see it within the repository in `~/rbc/ros/rbc_capture`. You can also quickly CD into it in the terminal using `roscd rbc_capture`.
+You have now created a package. You will see it within the repository in `~/gra/ros/gra_capture`. You can also quickly CD into it in the terminal using `roscd gra_capture`.
 
-1. Create a new file Python file for the publisher node called `hello_publisher.py` in `rbc_capture/src`
+1. Create a new file Python file for the publisher node called `hello_publisher.py` in `gra_capture/src`
 2. Edit the newly created file:
     
     ```python
@@ -80,7 +80,7 @@ This alias runs `catkin build` in the workspace directory and refreshes the envi
 3. In a new terminal, run the publisher node:
     
     ```bash
-    > rosrun rbc_capture hello_publisher.py
+    > rosrun gra_capture hello_publisher.py
     ```
     
 4. In another terminal, listen to the published topic:
