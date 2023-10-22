@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="400" src="https://github.com/ugsfume/gra/blob/mesh-import/doc/images/white%20logo%20combined.png">
+  <img width="400" src="https://github.com/ugsfume/gra/blob/main/doc/images/white%20logo%20combined.png">
 </p> <br />
 
 ## Welcome to gra
