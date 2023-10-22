@@ -3,6 +3,6 @@
 </p> <br />
 
 ## Welcome to gra
-This wiki provides an overview to Gryphon Racing AI (gra) repository. This wiki contains instructions for setting up dev environment and detailed description of custom methods and aliases.
+This wiki provides an overview to Gryphon Racing AI (gra) repository. This wiki contains instructions for setting up dev environment and detailed description of custom bash scripts and ROS packages.
 
 
