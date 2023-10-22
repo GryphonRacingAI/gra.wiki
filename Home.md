@@ -1,1 +1,3 @@
-Welcome to the Gryphon Racing AI wiki!
+Welcome to the Gryphon Racing AI (GRA) wiki!
+
+This wiki provides an overview to 
