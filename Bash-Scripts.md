@@ -14,7 +14,7 @@
     ### Example
     
     ```bash
-    root@heng-mint:~/gra# grainfo
+    root@mycomp:~/gra# grainfo
     Device: RoboCapture Dev Environment
     Master: Local
     roscore status: Not running
@@ -26,7 +26,7 @@
     ### Example
     
     ```bash
-    root@heng-mint:~/gra# pexport TEST_VAR "Hello world"
+    root@mycomp:~/gra# pexport TEST_VAR "Hello world"
     Variable TEST_VAR has been set to "Hello world" and pexported.
     ```
     
@@ -35,7 +35,7 @@
     ### Example
     
     ```bash
-    root@heng-mint:~/gra# punset TEST_VAR
+    root@mycomp:~/gra# punset TEST_VAR
     Variable TEST_VAR has been unset and removed from pexported variables.
     ```
     
@@ -52,7 +52,7 @@
     ### Example
     
     ```bash
-    root@heng-mint:~/gra# cb
+    root@mycomp:~/gra# cb
     ----------------------------------------------------
     Profile:                     default
     Extending:          [cached] /opt/ros/noetic
@@ -126,7 +126,7 @@ Note: The following are commands meant to be run on the Docker `devconatiner`. M
     ### Example
     
     ```bash
-    root@heng-mint:~/gra# RUN apt-get install -y x11-utils
+    root@mycomp:~/gra# RUN apt-get install -y x11-utils
     Hit:1 http://archive.ubuntu.com/ubuntu focal InRelease        
     ... # (removed for brevity)
     Processing triggers for libc-bin (2.31-0ubuntu9.9) ...
