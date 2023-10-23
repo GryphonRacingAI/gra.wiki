@@ -34,7 +34,7 @@ In regular linux, read up using `export` in bash. In our repository, many helper
 - `USER`: The current user's username
 - `SHELL`: The user's default shell
 
-# RoboCapture custom environmental variables
+# Custom environmental variables
 
 The following are defined in `~/.bashrc`
 
