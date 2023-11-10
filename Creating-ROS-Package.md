@@ -90,4 +90,4 @@ This alias runs `catkin build` in the workspace directory and refreshes the envi
     ```
     
 
-You should see the message `"Hello, ROS world!"` being published continuously.
+You should see the output `data: "Hello, ROS world!"` being written continuously.
