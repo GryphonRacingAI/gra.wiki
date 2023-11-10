@@ -9,13 +9,18 @@
     - Remember to run `sudo apt-get update` to make your OS know what the newest packages are
 - Install **VSCode**
 - Install the **Dev Containers** extension in VSCode
-- Install **Docker**
+- Install **Docker** 
     
     ```bash
     curl -fsSL https://get.docker.com -o get-docker.sh
     sudo sh ./get-docker.sh
     ```
-    
+- Add your user to the docker group (replace $USER with your username)
+    ```
+    sudo usermod -aG docker $USER
+    ```
+    Restart or log out and log back in
+
 - Install **Github Desktop** (my preference and makes life easier IMO)
     
     ```bash
