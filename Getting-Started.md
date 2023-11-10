@@ -9,7 +9,7 @@
     - Remember to run `sudo apt-get update` to make your OS know what the newest packages are
 - Install **VSCode**
 - Install the **Dev Containers** extension in VSCode
-- Install **Docker** 
+- Install **Docker**.
     You might need to install `curl` using `sudo apt install curl`.
     
     ```bash
