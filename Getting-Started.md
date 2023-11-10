@@ -10,7 +10,7 @@
 - Install **VSCode**
 - Install the **Dev Containers** extension in VSCode
 - Install **Docker** 
-You might need to install `curl` using `sudo apt install curl`.
+    You might need to install `curl` using `sudo apt install curl`.
     
     ```bash
     curl -fsSL https://get.docker.com -o get-docker.sh
