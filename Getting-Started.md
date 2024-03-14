@@ -33,6 +33,7 @@
 - **Open the repository in VSCode**
     - If you have done everything correctly up to this point, a popup should appear in VSCode asking if you want to reopen the repository in a container. Click yes, and it will start setting up the container automatically. It will probably take around 20 minutes, depending on your hardware specs. I recommend you click `show log` in the popup to see what’s going on in the background in case things go wrong.
 - If you got to this point, congratulations! You can start developing your package.
+- Continue to the next section if Linux is NOT installed in Virtual Machine.
 
 ## Enabling GPU Acceleration
 
@@ -40,13 +41,13 @@
 
 Enabling GPU acceleration in Docker allows for parallel processing capabilities, which helps with object recognition and point cloud processing.
 
-1. **Verify NVIDIA Drivers**: Ensure the NVIDIA drivers for your GPU are installed by running the following command in the terminal:
+- **Verify NVIDIA Drivers**: Ensure the NVIDIA drivers for your GPU are installed by running the following command in the terminal:
     ```
     nvidia-smi
     ```
    If the command prints information about your GPU, you have the drivers installed.
 
-2. **Add NVIDIA Package Repositories**: Add the NVIDIA package repositories to get the latest NVIDIA Docker support.
+- **Add NVIDIA Package Repositories**: Add the NVIDIA package repositories to get the latest NVIDIA Docker support.
     ```
     distribution=$(. /etc/os-release;echo $ID$VERSION_ID) \
     && curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add - \
@@ -54,7 +55,7 @@ Enabling GPU acceleration in Docker allows for parallel processing capabilities,
     ```
    This command identifies your Linux distribution and adds the correct NVIDIA repository.
 
-3. **Install the NVIDIA Docker Toolkit**: Finally, install the NVIDIA Docker toolkit with the following command:
+- **Install the NVIDIA Docker Toolkit**: Finally, install the NVIDIA Docker toolkit with the following command:
     ```
     sudo apt-get update
     sudo apt-get install nvidia-docker2
