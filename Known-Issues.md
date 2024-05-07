@@ -6,7 +6,14 @@ Currently, there's no known permanent fixes. The following recovery procedure is
 - Disconnect the remote connection to the container image on VScode, and close VScode.
 - Clean uninstall VScode:
 ```
-asd
+sudo apt-get purge code
+rm -r ~/.vscode/
+rm -r ~/.config/Code/
+```
+Instead, if VSCode has been installed with snap, the first line becomes:
+
+```
+sudo snap remove code
 ```
 
 
