@@ -17,9 +17,8 @@ sudo snap remove code
 ```
 - Reinstall VScode (snap or apt):
 ```
-sudo snap install code
+sudo snap install code --classic
 ```
-`--classic` is sometimes required for this
 - Reinstall VScode Dev-container extension \
 **If the issue still persists, try the following**
 - After clean reinstallation of VScode, **DO NOT** sync to your VScode extensions and enable only Dev-container
