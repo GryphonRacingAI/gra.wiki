@@ -1,4 +1,4 @@
-## Background
+## Dev-environment
 - Setting up ROS to run from scratch is not simple, because:
     - It is hard to run on Windows. Linux is recommended.
     - Specific ROS versions are tied to certain versions of Ubuntu. So if you install the wrong version of Ubuntu you will need to do a lot of work just to get it to run.
