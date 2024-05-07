@@ -31,5 +31,5 @@ sudo docker volume prune -a
 Then reinstall VScode, and rebuild image as normal.
 
 ### See Also
-https://github.com/microsoft/vscode-docker/issues/2875
+https://github.com/microsoft/vscode-docker/issues/2875 \
 https://github.com/ms-iot/vscode-ros/issues/393
