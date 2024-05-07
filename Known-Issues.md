@@ -1,6 +1,8 @@
 ## Dev-environment
-- Setting up ROS to run from scratch is not simple, because:
-    - It is hard to run on Windows. Linux is recommended.
-    - Specific ROS versions are tied to certain versions of Ubuntu. So if you install the wrong version of Ubuntu you will need to do a lot of work just to get it to run.
-- Instead, for our project we use **Docker**, which allows you to run a **containerised Ubuntu** (like a VM but with native performance) that works nicely anywhere
-- Your **host OS** (the computer that runs the Docker container) still needs to be **Linux** in order for you to access USB devices from the container, **which your task requires**.
+- Using Docker container in VScode can sometime lead to memory leak. This usually happens after switching the active git branch.
+- Symptoms include repeated port forwarding, as evident in the Ports tab in VScode, which can be self-triggered or triggered when launching a ROS process. Memory usage will increase exponentially in the process, eventually leading to the computer freezing completely.
+*** Recovery ***
+- Currently, there's no known fixes that can solve this once and for all. But following the 
+
+
+https://github.com/microsoft/vscode-docker/issues/2875
