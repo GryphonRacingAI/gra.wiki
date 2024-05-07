@@ -15,12 +15,21 @@ Instead, if VSCode has been installed with snap, the first line becomes:
 ```
 sudo snap remove code
 ```
-- Reinstall VScode (snap is preferred over apt):
+- Reinstall VScode (snap or apt):
 ```
 sudo snap install code
 ```
 `--classic` is sometimes required for this
+- Reinstall VScode Dev-container extension
+**If the issue still persists, try the following**
+- After clean reinstallation of VScode, **DO NOT** sync to your VScode extensions and enable only Dev-container
+- After VScode has been wiped clean, flush the built container images and volumes:
+```
+sudo docker system prune -a
+sudo docker volume prune -a
+```
+Then reinstall VScode, and rebuild image as normal.
 
-
-
+### See Also
 https://github.com/microsoft/vscode-docker/issues/2875
+https://github.com/ms-iot/vscode-ros/issues/393
