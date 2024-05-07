@@ -15,6 +15,12 @@ Instead, if VSCode has been installed with snap, the first line becomes:
 ```
 sudo snap remove code
 ```
+- Reinstall VScode (snap is preferred over apt):
+```
+sudo snap install code
+```
+`--classic` is sometimes required for this
+
 
 
 https://github.com/microsoft/vscode-docker/issues/2875
