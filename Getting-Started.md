@@ -16,7 +16,7 @@
     curl -fsSL https://get.docker.com -o get-docker.sh
     sudo sh ./get-docker.sh
     ```
-- Add your user to the docker group (replace $USER with your username)
+- Add your user to the docker group 
     ```
     sudo usermod -aG docker $USER
     ```
