@@ -8,6 +8,9 @@
 - Install **Ubuntu** or **Linux Mint** on your computer, not through WSL2, any version will do
     - Remember to run `sudo apt-get update` to make your OS know what the newest packages are
 - Install **VSCode**
+    ```
+    sudo snap install code --classic
+    ```
 - Install the **Dev Containers** extension in VSCode
 - Install **Docker**.
     You might need to install `curl` using `sudo apt install curl`.
